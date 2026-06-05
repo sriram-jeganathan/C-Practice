@@ -1,1 +1,2 @@
-# C-Practice
+# Basics of C Programming
+
